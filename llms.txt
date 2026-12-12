@@ -1,0 +1,11 @@
+# Concursos de datos e IA
+
+> Prepararse para los concursos de aprendizaje automático como los de Kaggle: leer la métrica, validar como el juez, cazar la fuga de datos, resolver cada familia de problemas (tabulares, series de tiempo, imágenes, texto, código con límites) y trabajar en equipo hasta la tabla privada.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/concursos-de-datos/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/concursos-de-datos/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/concursos-de-datos/temario.md)
